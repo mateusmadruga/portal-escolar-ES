@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Portal Acadêmico — Colégio Horizonte</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-login">
+  <a href="#conteudo-principal" class="skip-link">Ir para o formulário de login</a>
+
+  <div class="a11y-bar" role="region" aria-label="Barra de ferramentas de acessibilidade">
+    <div class="container a11y-bar__content">
+      <span class="a11y-bar__label">Acessibilidade:</span>
+      <div class="a11y-bar__controls">
+        <button type="button" id="btn-font-decrease" class="a11y-btn" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" id="btn-font-reset" class="a11y-btn" aria-label="Restaurar tamanho padrão da fonte">A</button>
+        <button type="button" id="btn-font-increase" class="a11y-btn" aria-label="Aumentar tamanho da fonte">A+</button>
+        <span class="a11y-divider" aria-hidden="true">|</span>
+        <button type="button" id="btn-theme-toggle" class="a11y-btn" aria-pressed="false">🌙 Modo Escuro</button>
+        <button type="button" id="btn-contrast-toggle" class="a11y-btn" aria-pressed="false">◐ Alto Contraste</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="brand">
+        <span class="brand__icon" aria-hidden="true">🎓</span>
+        <span class="brand__text">
+          <strong>Colégio Horizonte</strong>
+          <small>Portal Acadêmico</small>
+        </span>
+      </a>
+      <a href="index.html" class="btn btn-secondary">← Voltar ao Site</a>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="login-wrapper">
+    <section class="card login-card" aria-labelledby="titulo-login">
+      <header class="login-header">
+        <h1 id="titulo-login">Acesso ao Portal</h1>
+        <p>Selecione seu perfil e informe suas credenciais para continuar.</p>
+      </header>
+
+      <div class="demo-shortcuts" aria-label="Atalhos de preenchimento para demonstração">
+        <p class="demo-shortcuts__title"> Preenchimento rápido (Apresentação):</p>
+        <div class="demo-shortcuts__actions">
+          <button type="button" id="btn-demo-aluno" class="btn btn-outline btn-sm">
+             Preencher Dados de Aluno
+          </button>
+          <button type="button" id="btn-demo-professor" class="btn btn-outline btn-sm">
+             Preencher Dados de Professor
+          </button>
+        </div>
+      </div>
+
+      <form id="form-login" novalidate>
+        <fieldset class="profile-fieldset">
+          <legend>Perfil de Acesso</legend>
+          <div class="profile-selector">
+            <label class="profile-option">
+              <input type="radio" name="perfil" value="aluno" checked />
+              <span> Aluno</span>
+            </label>
+            <label class="profile-option">
+              <input type="radio" name="perfil" value="professor" />
+              <span> Professor</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="login-usuario">Matrícula ou E-mail institucional</label>
+          <input
+            type="text"
+            id="login-usuario"
+            name="usuario"
+            required
+            placeholder="Ex.: 2026001 ou carla@horizonte.edu.br"
+            autocomplete="username"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="login-senha">Senha</label>
+          <div class="password-field">
+            <input
+              type="password"
+              id="login-senha"
+              name="senha"
+              required
+              placeholder="Digite sua senha"
+              autocomplete="current-password"
+            />
+            <button
+              type="button"
+              id="btn-toggle-senha"
+              class="btn-password-toggle"
+              aria-label="Mostrar senha"
+              aria-pressed="false"
+            >
+               Mostrar
+            </button>
+          </div>
+        </div>
+
+        <div id="login-erro" class="alert-box alert-error" role="alert" hidden></div>
+
+        <button type="submit" class="btn btn-primary btn-block">Entrar no Portal</button>
+      </form>
+
+      <div class="login-hint">
+        <p><strong>Credenciais simuladas:</strong></p>
+        <p>Aluno: <code>2026001</code> / Senha: <code>aluno123</code></p>
+        <p>Professor: <code>carla@horizonte.edu.br</code> / Senha: <code>prof123</code></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

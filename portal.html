@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Acadêmico | Colégio Horizonte</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-portal">
+  <a href="#conteudo-principal" class="skip-link">Ir para o painel acadêmico</a>
+
+  <div class="a11y-bar" role="region" aria-label="Barra de ferramentas de acessibilidade">
+    <div class="container a11y-bar__content">
+      <span class="a11y-bar__label">Acessibilidade:</span>
+      <div class="a11y-bar__controls">
+        <button type="button" id="btn-font-decrease" class="a11y-btn" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" id="btn-font-reset" class="a11y-btn" aria-label="Restaurar tamanho padrão da fonte">A</button>
+        <button type="button" id="btn-font-increase" class="a11y-btn" aria-label="Aumentar tamanho da fonte">A+</button>
+        <span class="a11y-divider" aria-hidden="true">|</span>
+        <button type="button" id="btn-theme-toggle" class="a11y-btn" aria-pressed="false">🌙 Modo Escuro</button>
+        <button type="button" id="btn-contrast-toggle" class="a11y-btn" aria-pressed="false">◐ Alto Contraste</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="brand">
+        <span class="brand__icon" aria-hidden="true">🎓</span>
+        <span class="brand__text">
+          <strong>Colégio Horizonte</strong>
+          <small>Ambiente Acadêmico</small>
+        </span>
+      </a>
+
+      <div class="user-session-bar">
+        <div class="user-info">
+          <span id="portal-user-badge" class="role-badge">Perfil</span>
+          <strong id="portal-user-name">Carregando...</strong>
+        </div>
+        <button type="button" id="btn-logout" class="btn btn-danger btn-sm">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="section">
+    <div class="container">
+      <section class="rules-banner card" aria-label="Critérios de avaliação acadêmica">
+        <h2>Critérios Oficiais de Aprovação</h2>
+        <ul class="rules-list">
+          <li><strong>Média Final:</strong> (Nota 1 + Nota 2) / 2</li>
+          <li><strong>Frequência &lt; 75%:</strong> Reprovado por Falta</li>
+          <li><strong>Média ≥ 7,0 (e Freq. ≥ 75%):</strong> Aprovado</li>
+          <li><strong>Média entre 5,0 e 6,9 (e Freq. ≥ 75%):</strong> Recuperação</li>
+          <li><strong>Média &lt; 5,0 (e Freq. ≥ 75%):</strong> Reprovado por Nota</li>
+        </ul>
+      </section>
+
+      <section id="view-aluno" class="portal-panel" hidden>
+        <header class="panel-header">
+          <div>
+            <h1>Boletim Digital — Ano Letivo 2026</h1>
+            <p id="aluno-subtitulo">Matrícula e desempenho por disciplina.</p>
+          </div>
+          <div class="summary-chips" id="aluno-resumo-chips"></div>
+        </header>
+
+        <div class="table-wrapper card">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Disciplina</th>
+                <th scope="col">Professor(a)</th>
+                <th scope="col">Nota 1</th>
+                <th scope="col">Nota 2</th>
+                <th scope="col">Média Final</th>
+                <th scope="col">Frequência (%)</th>
+                <th scope="col">Situação</th>
+              </tr>
+            </thead>
+            <tbody id="tabela-boletim-body">
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="view-professor" class="portal-panel" hidden>
+        <header class="panel-header">
+          <div>
+            <h1>Diário de Classe — Desenvolvimento Web (3º Ano Técnico)</h1>
+            <p>Edite as notas (0 a 10) e a frequência (0% a 100%). Os cálculos e o salvamento ocorrem em tempo real.</p>
+          </div>
+          <div class="panel-actions">
+            <span id="save-status" class="save-status" role="status" aria-live="polite">✓ Dados sincronizados</span>
+            <button type="button" id="btn-reset-dados" class="btn btn-outline btn-sm">
+              ↺ Restaurar Dados Padrão
+            </button>
+          </div>
+        </header>
+
+        <div class="table-wrapper card">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Matrícula</th>
+                <th scope="col">Estudante</th>
+                <th scope="col">Nota 1 (0–10)</th>
+                <th scope="col">Nota 2 (0–10)</th>
+                <th scope="col">Média Final</th>
+                <th scope="col">Frequência (0–100%)</th>
+                <th scope="col">Situação</th>
+              </tr>
+            </thead>
+            <tbody id="tabela-diario-body">
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

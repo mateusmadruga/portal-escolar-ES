@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portal Escolar Integrado do Colégio Horizonte — Ensino Fundamental, Médio e Técnico com foco em acessibilidade e excelência acadêmica." />
+  <title>Colégio Horizonte | Portal Escolar Integrado</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Ir para o conteúdo principal</a>
+
+  <div class="a11y-bar" role="region" aria-label="Barra de ferramentas de acessibilidade">
+    <div class="container a11y-bar__content">
+      <span class="a11y-bar__label">Acessibilidade:</span>
+      <div class="a11y-bar__controls">
+        <button type="button" id="btn-font-decrease" class="a11y-btn" aria-label="Diminuir tamanho da fonte" title="Diminuir fonte">A-</button>
+        <button type="button" id="btn-font-reset" class="a11y-btn" aria-label="Restaurar tamanho padrão da fonte" title="Fonte padrão">A</button>
+        <button type="button" id="btn-font-increase" class="a11y-btn" aria-label="Aumentar tamanho da fonte" title="Aumentar fonte">A+</button>
+        <span class="a11y-divider" aria-hidden="true">|</span>
+        <button type="button" id="btn-theme-toggle" class="a11y-btn" aria-pressed="false">🌙 Modo Escuro</button>
+        <button type="button" id="btn-contrast-toggle" class="a11y-btn" aria-pressed="false">◐ Alto Contraste</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="brand" aria-label="Colégio Horizonte — Página Inicial">
+        <span class="brand__icon" aria-hidden="true">🎓</span>
+        <span class="brand__text">
+          <strong>Colégio Horizonte</strong>
+          <small>Educação que transforma</small>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        id="btn-menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="nav-principal"
+        aria-label="Abrir menu de navegação"
+      >
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="nav-principal" class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#segmentos" class="nav-link">Ensino</a></li>
+          <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+          <li><a href="#central-consulta" class="nav-link">Consultas</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+          <li>
+            <a href="login.html" class="btn btn-primary nav-cta">Portal Acadêmico</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="hero-carousel" aria-roledescription="carousel" aria-label="Destaques do Colégio Horizonte">
+      <div class="carousel-track" id="carousel-track">
+        <!-- Slide 1 -->
+        <article class="carousel-slide slide-1 is-active" role="group" aria-roledescription="slide" aria-label="Slide 1 de 3">
+          <div class="container slide-content">
+            <span class="slide-tag">Matrículas Abertas 2026</span>
+            <h1>Formação completa do Ensino Fundamental ao Técnico</h1>
+            <p>Metodologias ativas, laboratórios modernos e acompanhamento individualizado para preparar estudantes para os desafios reais.</p>
+            <div class="slide-actions">
+              <a href="#segmentos" class="btn btn-light">Conhecer Segmentos</a>
+              <a href="login.html" class="btn btn-outline-light">Acessar Portal</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="carousel-slide slide-2" role="group" aria-roledescription="slide" aria-label="Slide 2 de 3" hidden>
+          <div class="container slide-content">
+            <span class="slide-tag">Inovação & Tecnologia</span>
+            <h1>Ensino Técnico Integrado em Desenvolvimento de Sistemas</h1>
+            <p>Projetos práticos em programação, robótica e engenharia de software desde o 1º ano do Ensino Médio.</p>
+            <div class="slide-actions">
+              <a href="#central-consulta" class="btn btn-light">Ver Disciplinas</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="carousel-slide slide-3" role="group" aria-roledescription="slide" aria-label="Slide 3 de 3" hidden>
+          <div class="container slide-content">
+            <span class="slide-tag">Transparência Acadêmica</span>
+            <h1>Boletim Digital e Diário de Classe em tempo real</h1>
+            <p>Alunos e professores conectados em um ambiente acessível, rápido e transparente para acompanhar notas e frequência.</p>
+            <div class="slide-actions">
+              <a href="login.html" class="btn btn-light">Testar Portal Acadêmico</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="container carousel-controls">
+        <div class="carousel-arrows">
+          <button type="button" id="carousel-prev" class="carousel-btn" aria-label="Slide anterior">❮</button>
+          <button type="button" id="carousel-next" class="carousel-btn" aria-label="Próximo slide">❯</button>
+          <button type="button" id="carousel-pause" class="carousel-btn carousel-btn--pause" aria-pressed="false">
+            ⏸ Pausar
+          </button>
+        </div>
+
+        <div class="carousel-dots" role="tablist" aria-label="Selecionar slide">
+          <button type="button" class="carousel-dot is-active" data-slide="0" role="tab" aria-selected="true" aria-label="Ir para o slide 1"></button>
+          <button type="button" class="carousel-dot" data-slide="1" role="tab" aria-selected="false" aria-label="Ir para o slide 2"></button>
+          <button type="button" class="carousel-dot" data-slide="2" role="tab" aria-selected="false" aria-label="Ir para o slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="segmentos" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Segmentos de Ensino</h2>
+          <p>Uma jornada educacional planejada para cada fase do desenvolvimento do estudante.</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card card-hover">
+            <div class="card-icon" aria-hidden="true">📘</div>
+            <h3>Ensino Fundamental</h3>
+            <p>Consolidação da leitura, raciocínio lógico, ciências e cidadania com projetos interdisciplinares e acompanhamento próximo.</p>
+            <ul class="card-list">
+              <li>1º ao 9º ano (Manhã e Tarde)</li>
+              <li>Oficinas de leitura e matemática</li>
+              <li>Iniciação científica e robótica</li>
+            </ul>
+          </article>
+
+          <article class="card card-hover">
+            <div class="card-icon" aria-hidden="true">🎯</div>
+            <h3>Ensino Médio</h3>
+            <p>Preparação sólida para o ENEM e principais vestibulares, aliada a simulados periódicos, redação orientada e projeto de vida.</p>
+            <ul class="card-list">
+              <li>Itinerários formativos atualizados</li>
+              <li>Plantões de dúvidas semanais</li>
+              <li>Simulados no modelo TRI</li>
+            </ul>
+          </article>
+
+          <article class="card card-hover">
+            <div class="card-icon" aria-hidden="true">💻</div>
+            <h3>Ensino Técnico</h3>
+            <p>Formação profissionalizante integrada ou subsequente com foco em tecnologia, gestão e prática orientada ao mercado.</p>
+            <ul class="card-list">
+              <li>Desenvolvimento de Sistemas</li>
+              <li>Laboratórios equipados e projetos reais</li>
+              <li>Certificação reconhecida pelo MEC</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="diferenciais" class="section section-alt">
+      <div class="container">
+        <header class="section-header">
+          <h2>Diferenciais do Colégio Horizonte</h2>
+          <p>Estrutura pensada para inclusão, inovação e bem-estar escolar.</p>
+        </header>
+
+        <div class="cards-grid cards-grid--four">
+          <article class="card card-hover">
+            <div class="card-icon" aria-hidden="true">♿</div>
+            <h3>Inclusão & Acessibilidade</h3>
+            <p>Ambientes físicos adaptados, sala de recursos multifuncionais e portal digital alinhado às diretrizes WCAG.</p>
+          </article>
+
+          <article class="card card-hover">
+            <div class="card-icon" aria-hidden="true">🔬</div>
+            <h3>Cultura Maker</h3>
+            <p>Laboratórios de informática, ciências e prototipagem para transformar teoria em soluções práticas.</p>
+          </article>
+
+          <article class="card card-hover">
+            <div class="card-icon" aria-hidden="true">🤝</div>
+            <h3>Apoio Psicopedagógico</h3>
+            <p>Equipe dedicada ao acolhimento socioemocional e diálogo contínuo com estudantes e famílias.</p>
+          </article>
+
+          <article class="card card-hover">
+            <div class="card-icon" aria-hidden="true">📊</div>
+            <h3>Gestão Transparente</h3>
+            <p>Acompanhamento de notas, frequência e avisos centralizados em um portal acadêmico intuitivo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="central-consulta" class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Central de Consulta</h2>
+          <p>Pesquise disciplinas, avisos gerais e editais publicados pela secretaria acadêmica.</p>
+        </header>
+
+        <div class="consulta-toolbar">
+          <div class="tabs" role="tablist" aria-label="Categorias de consulta">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="disciplinas">
+              Disciplinas
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="avisos">
+              Avisos Gerais
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="editais">
+              Editais
+            </button>
+          </div>
+
+          <div class="search-box">
+            <label for="busca-consulta" class="sr-only">Filtrar itens da aba selecionada</label>
+            <input
+              type="search"
+              id="busca-consulta"
+              placeholder="Buscar por título, código ou palavra-chave..."
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div id="consulta-resultados" class="cards-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="contato" class="section section-alt">
+      <div class="container contato-layout">
+        <div class="contato-info">
+          <h2>Fale com a Secretaria</h2>
+          <p>Tire dúvidas sobre matrículas, transferências, bolsas ou agendamentos de visita pedagógica.</p>
+
+          <ul class="info-list">
+            <li><strong>Endereço:</strong> Av. do Conhecimento, 1250 — Centro, Brasília/DF</li>
+            <li><strong>Telefone:</strong> (61) 3300-4500</li>
+            <li><strong>E-mail:</strong> secretaria@colegiohorizonte.edu.br</li>
+            <li><strong>Atendimento:</strong> Segunda a Sexta, das 07h30 às 18h30</li>
+          </ul>
+        </div>
+
+        <form id="form-contato" class="card form-card" novalidate>
+          <h3>Enviar Mensagem</h3>
+
+          <div class="form-group">
+            <label for="contato-nome">Nome completo <span aria-hidden="true">*</span></label>
+            <input type="text" id="contato-nome" name="nome" required placeholder="Ex.: Maria Clara Silva" />
+            <span class="error-msg" id="erro-nome" role="alert"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contato-email">E-mail <span aria-hidden="true">*</span></label>
+              <input type="email" id="contato-email" name="email" required placeholder="nome@exemplo.com" />
+              <span class="error-msg" id="erro-email" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contato-telefone">Telefone / WhatsApp <span aria-hidden="true">*</span></label>
+              <input type="tel" id="contato-telefone" name="telefone" required placeholder="(61) 99999-9999" maxlength="15" />
+              <span class="error-msg" id="erro-telefone" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contato-mensagem">Mensagem <span aria-hidden="true">*</span></label>
+            <textarea id="contato-mensagem" name="mensagem" rows="4" required placeholder="Escreva como podemos ajudar..."></textarea>
+            <span class="error-msg" id="erro-mensagem" role="alert"></span>
+          </div>
+
+          <div class="form-group form-checkbox">
+            <input type="checkbox" id="contato-lgpd" name="lgpd" required />
+            <label for="contato-lgpd">
+              Concordo com o tratamento dos meus dados exclusivamente para retorno deste atendimento, conforme a LGPD (Lei nº 13.709/2018).
+            </label>
+          </div>
+          <span class="error-msg" id="erro-lgpd" role="alert"></span>
+
+          <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+
+          <div id="contato-sucesso" class="alert-box alert-success" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>🎓 Colégio Horizonte</h3>
+        <p>Projeto Acadêmico Demonstrativo — Portal Escolar Integrado unindo Interface Acessível e Engenharia de Software.</p>
+      </div>
+
+      <div>
+        <h4>Navegação Rápida</h4>
+        <ul class="footer-links">
+          <li><a href="#segmentos">Segmentos de Ensino</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#central-consulta">Central de Consulta</a></li>
+          <li><a href="login.html">Acesso ao Portal Acadêmico</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Institucional</h4>
+        <p>CNPJ: 00.123.456/0001-99 (Fictício)</p>
+        <p>Credenciamento Educacional Demonstrativo</p>
+        <p>Conformidade WCAG 2.1 AA/AAA</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Colégio Horizonte. Todos os direitos reservados — Sistema Demonstrativo. </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
