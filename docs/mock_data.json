@@ -1,0 +1,56 @@
+{
+  "turma_exemplo": {
+    "id": 1,
+    "nome": "2º Ano B — Ensino Médio",
+    "ano_letivo": 2026,
+    "turno": "Matutino"
+  },
+  "usuarios_demonstracao": [
+    {
+      "id": 10,
+      "nome": "Prof. Carlos Mendes",
+      "email": "prof.carlos@horizonte.edu.br",
+      "perfil": "professor",
+      "registro_funcional": "DOC-2026-01"
+    },
+    {
+      "id": 20,
+      "nome": "Lucas Almeida",
+      "email": "lucas.almeida@aluno.horizonte.edu.br",
+      "perfil": "aluno",
+      "matricula": "20260145"
+    }
+  ],
+  "avaliacoes_exemplo": [
+    {
+      "id": 1,
+      "aluno": "Ana Clara Silva (20260101)",
+      "disciplina": "Matemática e Lógica",
+      "nota1": 8.5,
+      "nota2": 9.0,
+      "frequencia": 96,
+      "media_calculada": 8.75,
+      "situacao": "Aprovado"
+    },
+    {
+      "id": 2,
+      "aluno": "Gabriel Santos (20260103)",
+      "disciplina": "Língua Portuguesa",
+      "nota1": 5.5,
+      "nota2": 6.0,
+      "frequencia": 92,
+      "media_calculada": 5.75,
+      "situacao": "Recuperação"
+    },
+    {
+      "id": 3,
+      "aluno": "Mariana Costa (20260104)",
+      "disciplina": "Física Aplicada",
+      "nota1": 4.0,
+      "nota2": 5.0,
+      "frequencia": 72,
+      "media_calculada": 4.5,
+      "situacao": "Reprovado por Falta"
+    }
+  ]
+}
